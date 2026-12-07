@@ -10,27 +10,21 @@ names = ["Sara", "Noura", "Lama", "Reem", "Amal", "Lama"]
 def count_names(names):
     return len(names)
 
-def main():
-    print("Welcome to the Class List Manager!")
-    print("Class list:", names)
-    print("Number of names:", count_names(names))
 
-main()
-
-# Written by: Farah (task 2)
+# Written by: Farah (Task 2)
 def search_name(names, name):
     for n in names:
         if n == name:
             return True
-    return False 
+    return False
 
 
-# Written by: Alhaton  (task 3)
+# Written by: Alhaton (Task 3)
 def sort_names(names):
     return sorted(names)
 
 
-# Written by: Farah (task 5)
+# Written by: Farah (Task 5)
 def names_starting_with(names, letter):
     result = []
     for name in names:
@@ -39,22 +33,9 @@ def names_starting_with(names, letter):
     return result
 
 
-# Written by: Alhaton  (task 6)
+# Written by: Alhaton (Task 6)
 def to_upper(names):
     return [name.upper() for name in names]
-
-def main():
-    print("Welcome to the Class List Manager!")
-    print("Class list:", names)
-    # Each student calls her function here, for example:
-    # print("Number of names:", count_names(names))
-    print("Sorted names:", sort_names(names))
-    print("Upper names:", to_upper(names))
-    print("Is Reem in the list?", search_name(names, "Reem"))
-    print("Names starting with L:", names_starting_with(names, "L"))
-
-
-main()
 
 
 # Written by: Leen (Task 7)
@@ -65,12 +46,6 @@ def count_vowels(name):
             count += 1
     return count
 
-def main():
-    print("Welcome to the Class List Manager!")
-    print("Class list:", names)
-    print("Number of vowels:", count_vowels(names[0]))
-
-main()
 
 # Written by: Noura (Task 8)
 def remove_duplicates(names):
@@ -80,9 +55,18 @@ def remove_duplicates(names):
             new_names.append(name)
     return new_names
 
+
+# ===== One main() function that calls all the functions =====
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
+    print("Number of names:", count_names(names))
+    print("Sorted names:", sort_names(names))
+    print("Upper names:", to_upper(names))
+    print("Is Reem in the list?", search_name(names, "Reem"))
+    print("Names starting with L:", names_starting_with(names, "L"))
+    print("Number of vowels in", names[0] + ":", count_vowels(names[0]))
     print("Names without duplicates:", remove_duplicates(names))
+
 
 main()
